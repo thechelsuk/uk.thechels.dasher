@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en-GB">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f6ede1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
+    <meta name="description"
+      content="A free Apple TV dashboard: a HomeKit camera, Apple Weather, your calendar, RSS feeds, GitHub alerts and Apple Music, laid out from your iPhone.">
+    <meta name="author" content="thechelsuk">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://dasher.thechels.uk/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dasher">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://dasher.thechels.uk/">
+    <meta property="og:title" content="Dasher: a dashboard for Apple TV">
+    <meta property="og:description"
+      content="Cameras, weather, calendar, feeds, GitHub and Music on one calm Apple TV dashboard, laid out from your iPhone. Free, no ads, no accounts.">
+    <meta property="og:image" content="https://dasher.thechels.uk/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dasher: your home, at a glance, on the big screen">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dasher: a dashboard for Apple TV">
+    <meta name="twitter:description" content="Your home at a glance on the big screen. Free, no ads, no accounts.">
+    <meta name="twitter:image" content="https://dasher.thechels.uk/images/og-image.png">
+    <meta name="twitter:image:alt" content="Dasher: your home, at a glance, on the big screen">
+    <title>Dasher: Apple TV Dashboard for Your Home</title>
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="images/dasher-app-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/dasher-app-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js"></script>
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="i9FSFAekQuon/3aaoIMCZg" async></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://thechels.uk/#person",
+            "name": "Mat Benfield",
+            "alternateName": "thechelsuk",
+            "url": "https://thechels.uk/",
+            "sameAs": [
+              "https://links.thechels.uk/",
+              "https://github.com/thechelsuk",
+              "https://apps.apple.com/gb/developer/mat-benfield/id1818791310"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://dasher.thechels.uk/#website",
+            "url": "https://dasher.thechels.uk/",
+            "name": "Dasher",
+            "inLanguage": "en-GB",
+            "publisher": { "@id": "https://thechels.uk/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://dasher.thechels.uk/#app",
+            "name": "Dasher: TV Dashboard",
+            "alternateName": "Dasher",
+            "operatingSystem": "tvOS 27 or later, iOS 27 or later, iPadOS 27 or later",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://dasher.thechels.uk/",
+            "image": "https://dasher.thechels.uk/images/dasher-app-icon.png",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "GBP",
+              "description": "Free, with no ads and no accounts. Optional tips unlock nothing."
+            },
+            "description": "Dasher is a dashboard for Apple TV: a 4 by 3 grid of tiles showing a HomeKit camera, Apple Weather, calendar events, RSS and Atom feeds, GitHub alerts and Apple Music, laid out from an iPhone or iPad and synced through the user's own iCloud.",
+            "inLanguage": "en-GB",
+            "featureList": [
+              "HomeKit camera live view",
+              "Apple Weather: now, today and the days ahead",
+              "RSS and Atom feeds, such as local alerts",
+              "Today's and tomorrow's calendar events, shared from the iPhone",
+              "GitHub Dependabot, code scanning and secret scanning alerts, issues and pull requests",
+              "Apple Music now playing, with play, pause, skip and shuffle",
+              "Smart stacks that rotate and bring anything new to the front",
+              "A news ticker with today's posts from up to five feeds",
+              "Four themes: Ink and orange, Graphite and sage, Plum and peach, and Christmas",
+              "Laid out on iPhone or iPad, synced through iCloud"
+            ],
+            "author": { "@id": "https://thechels.uk/#person" },
+            "publisher": { "@id": "https://thechels.uk/#person" }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://dasher.thechels.uk/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What do I need to use Dasher?",
+                "acceptedAnswer": { "@type": "Answer", "text": "An Apple TV with tvOS 27 or later, and an iPhone or iPad with iOS or iPadOS 27 or later, both signed in to the same iCloud account. You lay out the tiles on the iPhone or iPad, and the Apple TV shows them." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I see my HomeKit doorbell or camera on Apple TV?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. The camera tile shows a live view of a HomeKit camera you choose, such as the front door. Video goes from your home to your Apple TV through HomeKit and is never recorded or stored." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I show an RSS feed or news ticker on Apple TV?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. A feed tile shows the latest posts from any RSS or Atom feed, and the news ticker along the bottom scrolls today's posts from up to five feeds." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Dasher cost anything?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. It's free, with no ads and no accounts. There's an optional tip jar if you'd like to say thanks; it unlocks nothing." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Dasher send my data anywhere?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Dasher has no servers of its own. Your layout syncs through your own iCloud, feeds are fetched from the sites that publish them, weather comes from Apple Weather, and GitHub tokens are stored encrypted in your private iCloud and only sent to GitHub." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="webmention" href="https://webmention.io/thechels.uk/webmention" />
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <a class="brand" href="/" aria-label="Dasher home"><img src="images/dasher-app-icon.svg" alt="" width="32" height="32">Dasher</a>
+      <div class="top-end">
+        <span class="theme" role="group" aria-label="Colour theme">
+          <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Light theme" title="Light">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme" title="Dark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+          </button>
+          <button type="button" data-theme-choice="system" aria-pressed="true" aria-label="Match system theme" title="System">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          </button>
+        </span>
+        <a class="top-get" href="#get">Get Dasher</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">A dashboard for Apple TV</p>
+          <h1 id="hero-title">Your home, at a glance, <em>on the big screen</em></h1>
+          <p class="lede">Who's at the door, whether it'll rain, what's on today, the local alerts, your GitHub and what's playing, on one calm screen. Laid out from your iPhone, free, with no ads and no accounts.</p>
+        </div>
+
+        <div class="scene on" data-tv="ink">
+          <svg class="room" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" class="s-wall-top"/>
+                <stop offset="1" class="s-wall-bottom"/>
+              </linearGradient>
+              <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" class="s-floor-top"/>
+                <stop offset="1" class="s-floor-bottom"/>
+              </linearGradient>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" class="s-sky-top"/>
+                <stop offset="1" class="s-sky-bottom"/>
+              </linearGradient>
+              <radialGradient id="lampglow">
+                <stop offset="0" stop-color="#ffd27a" stop-opacity=".85"/>
+                <stop offset=".35" stop-color="#ffb347" stop-opacity=".32"/>
+                <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="spill">
+                <stop offset="0" class="s-spill" stop-opacity=".55"/>
+                <stop offset="1" class="s-spill" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" class="s-sofa-top"/>
+                <stop offset="1" class="s-sofa-bottom"/>
+              </linearGradient>
+            </defs>
+
+            <rect width="1600" height="1000" fill="url(#wall)"/>
+            <g class="paper">
+              <path d="M0 0h1600v815H0z" fill="none"/>
+              <g class="stripes">
+                <rect x="40" y="0" width="6" height="800"/><rect x="200" y="0" width="6" height="800"/><rect x="440" y="0" width="6" height="800"/><rect x="1180" y="0" width="6" height="800"/><rect x="1380" y="0" width="6" height="800"/><rect x="1540" y="0" width="6" height="800"/>
+              </g>
+            </g>
+
+            <ellipse class="spill" cx="800" cy="500" rx="560" ry="380" fill="url(#spill)"/>
+
+            <g class="window">
+              <rect x="112" y="142" width="276" height="426" rx="10" class="frame"/>
+              <rect x="128" y="158" width="244" height="394" rx="4" fill="url(#sky)"/>
+              <g class="night">
+                <circle cx="300" cy="230" r="26" class="moon"/>
+                <circle cx="312" cy="222" r="24" fill="url(#sky)"/>
+                <circle cx="170" cy="210" r="2.4" class="star"/><circle cx="220" cy="270" r="1.8" class="star"/><circle cx="335" cy="330" r="2" class="star"/><circle cx="180" cy="360" r="1.6" class="star"/><circle cx="260" cy="190" r="1.5" class="star"/>
+              </g>
+              <g class="day">
+                <ellipse cx="200" cy="260" rx="46" ry="16" class="cloud"/><ellipse cx="232" cy="248" rx="30" ry="16" class="cloud"/>
+                <ellipse cx="320" cy="350" rx="34" ry="11" class="cloud"/>
+              </g>
+              <path d="M128 470c40-30 80-20 120-34s90-6 124 10v106H128z" class="hills"/>
+              <rect x="246" y="158" width="8" height="394" class="frame"/>
+              <rect x="128" y="352" width="244" height="8" class="frame"/>
+              <rect x="100" y="562" width="300" height="14" rx="4" class="sill"/>
+              <path d="M80 120h340" class="rail"/>
+              <path d="M84 126c20 120 10 300 34 470h-64c6-170 0-330 10-470z" class="curtain"/>
+              <path d="M416 126c-20 120-10 300-34 470h64c-6-170 0-330-10-470z" class="curtain"/>
+            </g>
+
+            <g class="picture">
+              <rect x="1388" y="196" width="140" height="170" rx="6" class="frame"/>
+              <rect x="1400" y="208" width="116" height="146" class="mount"/>
+              <path d="M1404 340l34-54 22 30 20-24 32 48z" class="art-a"/>
+              <circle cx="1488" cy="244" r="14" class="art-b"/>
+            </g>
+
+            <rect x="0" y="800" width="1600" height="16" class="skirting"/>
+            <rect x="0" y="815" width="1600" height="185" fill="url(#floor)"/>
+            <g class="boards">
+              <path d="M0 860h1600M0 912h1600M0 966h1600"/>
+            </g>
+            <ellipse cx="800" cy="930" rx="640" ry="64" class="rug"/>
+
+            <g class="plant">
+              <path d="M340 740C330 680 300 640 262 600M340 740c4-70 0-140 16-210M340 740c14-50 40-90 78-120M340 740c-20-40-56-60-100-66" class="stem"/>
+              <path d="M262 600c-40-6-70-40-74-84 40 0 74 30 74 84z" class="leaf"/>
+              <path d="M356 530c-30-30-30-80 0-110 30 30 30 80 0 110z" class="leaf-2"/>
+              <path d="M418 620c4-44 36-76 80-80-4 44-36 76-80 80z" class="leaf"/>
+              <path d="M240 674c-44 10-84-8-104-46 44-10 84 8 104 46z" class="leaf-2"/>
+              <path d="M300 640c-34-20-46-60-30-96 34 20 46 60 30 96z" class="leaf-2"/>
+              <path d="M380 600c0-40 26-72 64-80 0 40-26 72-64 80z" class="leaf-2"/>
+              <path d="M300 735h80l-10 80h-60z" class="pot"/>
+            </g>
+
+            <g class="sideboard">
+              <rect x="420" y="688" width="760" height="112" rx="10" class="wood"/>
+              <path d="M610 700v88M800 700v88M990 700v88" class="seam"/>
+              <circle cx="595" cy="744" r="5" class="knob"/><circle cx="785" cy="744" r="5" class="knob"/><circle cx="975" cy="744" r="5" class="knob"/><circle cx="1165" cy="744" r="0" class="knob"/>
+              <rect x="446" y="800" width="14" height="16" class="leg"/><rect x="1140" y="800" width="14" height="16" class="leg"/>
+              <rect x="1050" y="640" width="70" height="48" rx="4" class="books"/>
+              <rect x="1062" y="626" width="18" height="62" rx="2" class="book2"/>
+            </g>
+
+            <rect x="730" y="682" width="140" height="8" rx="3" class="tvfoot"/>
+            <rect x="468" y="300" width="664" height="384" rx="10" class="tvframe"/>
+
+            <g class="lamp">
+              <ellipse cx="1236" cy="350" rx="230" ry="230" class="lampglow" fill="url(#lampglow)"/>
+              <path d="M1236 400v410" class="pole"/>
+              <ellipse cx="1236" cy="812" rx="44" ry="8" class="lampbase"/>
+              <path d="M1180 300h112l30 104h-172z" class="shade"/>
+              <path d="M1150 404h172" class="shade-rim"/>
+            </g>
+
+            <g class="sofa">
+              <path d="M220 1000V902c0-36 26-58 62-58h1036c36 0 62 22 62 58v98z" fill="url(#sofa)"/>
+              <path d="M300 860c0-40 40-62 90-62h120c40 0 60 24 56 56l-4 22H300z" class="cushion"/>
+              <path d="M1300 860c0-40-40-62-90-62h-120c-40 0-60 24-56 56l4 22h262z" class="cushion"/>
+              <path d="M690 870c10-26 40-40 74-36l92 12c28 4 44 26 36 48z" class="throw"/>
+              <path d="M180 1000v-90c0-30 18-48 46-48h28v138zM1420 1000v-90c0-30-18-48-46-48h-28v138z" class="arm"/>
+            </g>
+          </svg>
+
+          <div class="screen" role="img" aria-label="An Apple TV showing the Dasher dashboard: a front door camera, Cheltenham's weather, local alerts, GitHub, music playing, today's calendar and a rotating stack of bus, flood and power cut feeds, with a news ticker along the bottom.">
+            <canvas class="static" width="160" height="90" aria-hidden="true"></canvas>
+            <div class="dash" aria-hidden="true">
+              <div class="garland">
+                <svg viewBox="0 0 400 40" preserveAspectRatio="none">
+                  <path class="tinsel" d="M0 2Q50 22 100 2T200 2T300 2T400 2"/>
+                  <path class="wire" d="M0 4Q40 20 80 4T160 4T240 4T320 4T400 4"/>
+                </svg>
+                <span class="bulbs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <b class="bauble b1"></b><b class="bauble b2"></b>
+              </div>
+
+              <div class="tile camera">
+                <p class="th"><svg><use href="#i-camera"/></svg>Front door</p>
+                <div class="feedview">
+                  <span class="door"></span><span class="step"></span>
+                  <span class="live"><i></i>LIVE</span>
+                </div>
+              </div>
+
+              <div class="tile weather">
+                <p class="th"><svg><use href="#i-weather"/></svg>Cheltenham</p>
+                <div class="now">
+                  <svg class="big"><use href="#i-rain"/></svg>
+                  <p class="temp">11°</p>
+                  <p class="cond">Light rain<br><span>Feels like 8° · H 12° L 6°</span></p>
+                </div>
+                <ol class="days">
+                  <li><span>Mon</span><svg><use href="#i-cloud"/></svg><b>9°</b></li>
+                  <li><span>Tue</span><svg><use href="#i-weather"/></svg><b>10°</b></li>
+                  <li><span>Wed</span><svg><use href="#i-sun"/></svg><b>8°</b></li>
+                  <li><span>Thu</span><svg><use href="#i-rain"/></svg><b>7°</b></li>
+                  <li><span>Fri</span><svg><use href="#i-cloud"/></svg><b>9°</b></li>
+                </ol>
+              </div>
+
+              <div class="tile alerts">
+                <p class="th"><svg><use href="#i-feed"/></svg>Alerts</p>
+                <ul class="items">
+                  <li class="new"><span>Flood</span>Flood alert: Upper Bristol Avon area<time>12m</time></li>
+                  <li class="new"><span>Weather</span>Yellow warning: rain until 18:00<time>47m</time></li>
+                  <li><span>Power</span>Power cut: GL52, restored<time>1h</time></li>
+                  <li><span>Bus</span>Bus diversion: Hewlett Road<time>3h</time></li>
+                  <li><span>Roads</span>Road works: Bath Road lane closed<time>5h</time></li>
+                  <li><span>Rail</span>Rail: Cheltenham Spa minor delays<time>7h</time></li>
+                </ul>
+              </div>
+
+              <div class="tile music">
+                <p class="th"><svg><use href="#i-music"/></svg>Music</p>
+                <div class="np">
+                  <span class="art"></span>
+                  <p><b>Morning Light</b><span>The Demo Band</span></p>
+                </div>
+                <span class="bar"><i></i></span>
+                <p class="controls"><svg><use href="#i-prev"/></svg><svg><use href="#i-pause"/></svg><svg><use href="#i-next"/></svg></p>
+              </div>
+
+              <div class="tile github">
+                <p class="th"><svg><use href="#i-github"/></svg>GitHub</p>
+                <ul class="repos">
+                  <li><b>com.uk.hiyd</b><span class="alert">1 Dependabot</span><span>2 issues</span></li>
+                  <li><b>uk.cheltenham-od</b><span>6 issues</span><span>2 PRs</span></li>
+                  <li><b>hq</b><span>3 issues</span><span>1 PR</span></li>
+                  <li><b>news</b><span>3 issues</span></li>
+                </ul>
+              </div>
+
+              <div class="tile calendar">
+                <p class="th"><svg><use href="#i-calendar"/></svg>Calendar</p>
+                <div class="cols">
+                  <div>
+                    <p class="day">Today</p>
+                    <p class="ev" style="--c:#4FC3B5"><time>15:00</time>Call with Sam</p>
+                    <p class="ev" style="--c:#FFC857"><time>19:30</time>Five-a-side</p>
+                  </div>
+                  <div>
+                    <p class="day">Tomorrow</p>
+                    <p class="ev" style="--c:#8FA3C2"><time>All day</time>Bin day: recycling</p>
+                    <p class="ev" style="--c:#FF6B6B"><time>13:00</time>Dentist</p>
+                    <p class="ev" style="--c:#4FC3B5"><time>15:15</time>School pick-up</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tile stack">
+                <div class="card is-on">
+                  <p class="th"><svg><use href="#i-feed"/></svg>Bus disruptions</p>
+                  <ul class="items">
+                    <li class="new"><span>Bus</span>Stagecoach D: diverted via Hales Road<time>12m</time></li>
+                    <li><span>Bus</span>Route 94: Gloucester Road stop closed<time>47m</time></li>
+                  </ul>
+                </div>
+                <div class="card">
+                  <p class="th"><svg><use href="#i-feed"/></svg>Flood</p>
+                  <ul class="items">
+                    <li class="new"><span>Flood</span>Flood alert: River Chelt<time>12m</time></li>
+                    <li><span>Flood</span>Flood alert: Upper Bristol Avon area<time>47m</time></li>
+                  </ul>
+                </div>
+                <div class="card">
+                  <p class="th"><svg><use href="#i-feed"/></svg>Power cuts</p>
+                  <ul class="items">
+                    <li><span>Power</span>Power cut: GL52, restored<time>12m</time></li>
+                    <li><span>Power</span>Planned work: GL50, Tuesday 09:00<time>47m</time></li>
+                  </ul>
+                </div>
+                <p class="dots"><i></i><i></i><i></i></p>
+              </div>
+
+              <div class="ticker">
+                <p><span><b>Local:</b> Promenade lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Tewkesbury Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
+                <p aria-hidden="true"><span><b>Local:</b> Promenade lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Tewkesbury Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
+              </div>
+            </div>
+            <span class="glass" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="picker" role="group" aria-label="TV theme">
+          <p class="picker-label">TV theme</p>
+          <button type="button" data-tv-theme="ink" aria-pressed="true"><i style="--a:#0E0D0C;--b:#FF9100"></i>Ink and orange</button>
+          <button type="button" data-tv-theme="sage" aria-pressed="false"><i style="--a:#2B3238;--b:#B9E0B3"></i>Graphite and sage</button>
+          <button type="button" data-tv-theme="plum" aria-pressed="false"><i style="--a:#2A1131;--b:#F6A06B"></i>Plum and peach</button>
+          <button type="button" data-tv-theme="christmas" aria-pressed="false"><i style="--a:#052E1A;--b:#FF8E85"></i>Christmas</button>
+        </div>
+      </section>
+
+      <section class="tiles" id="tiles" aria-labelledby="tiles-title">
+        <div class="inner">
+          <h2 id="tiles-title">Six kinds of tile</h2>
+          <p class="section-lede">Put them anywhere on a 4 by 3 grid, as big or as small as you like.</p>
+          <ul class="tile-list">
+            <li>
+              <svg aria-hidden="true"><use href="#i-camera"/></svg>
+              <h3>Camera</h3>
+              <p>A live view of a HomeKit camera, such as the front door. Never recorded, never stored.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-weather"/></svg>
+              <h3>Weather</h3>
+              <p>Now, today's high and low, and the days ahead, from Apple Weather, for any town or postcode.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-feed"/></svg>
+              <h3>Feeds</h3>
+              <p>The latest posts from any RSS or Atom feed: local news, bus disruption, flood or power cut alerts.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-calendar"/></svg>
+              <h3>Calendar</h3>
+              <p>Today's and tomorrow's events, from the calendars you choose to share from your iPhone.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-github"/></svg>
+              <h3>GitHub</h3>
+              <p>Dependabot, code scanning and secret scanning alerts, issues and pull requests, across your repositories.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-music"/></svg>
+              <h3>Music</h3>
+              <p>What's playing on the Apple TV, with play, pause and skip, or a button that shuffles a playlist.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="layout" aria-labelledby="layout-title">
+        <div class="inner split">
+          <div>
+            <h2 id="layout-title">Laid out from your iPhone</h2>
+            <p class="section-lede">Dasher on your iPhone or iPad is the editor. Change something there, and the TV usually follows within a minute, through your own iCloud.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Drag and tap</dt><dd>Touch and hold a tile to move it. Tap it to change its size, its title or what it shows.</dd></div>
+            <div><dt>Smart stacks</dt><dd>Put several tiles in one place. They take turns, and a tile with something new comes to the front.</dd></div>
+            <div><dt>News ticker</dt><dd>Today's posts from up to five feeds scroll along the bottom of the screen.</dd></div>
+            <div><dt>A closer look</dt><dd>Select the camera or the weather on the TV to see it larger, over the dashboard.</dd></div>
+            <div><dt>Made for the TV</dt><dd>Keep the Apple TV awake while Dasher is open, or let it dim after a while.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="private" aria-labelledby="private-title">
+        <div class="inner">
+          <h2 id="private-title">No ads. No accounts. <em>No servers of our own.</em></h2>
+          <p>Your layout syncs through your own iCloud. Camera video goes from your home to your TV through HomeKit and is never recorded. GitHub tokens are kept encrypted in your private iCloud and only ever sent to GitHub. Read the <a href="https://thechels.uk/app/privacy">privacy policy</a>.</p>
+        </div>
+      </section>
+
+      <section class="steps" aria-labelledby="steps-title">
+        <div class="inner">
+          <h2 id="steps-title">Up and running in three steps</h2>
+          <ol class="step-list">
+            <li><h3>Install it twice</h3><p>Get Dasher on your Apple TV and on your iPhone or iPad, signed in to the same iCloud account.</p></li>
+            <li><h3>Lay out your tiles</h3><p>On the iPhone, add tiles to the grid, choose a theme and add feeds to the ticker.</p></li>
+            <li><h3>Open it on the TV</h3><p>Your dashboard appears on the Apple TV. Leave it on in the kitchen, the hall or the living room.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="inner">
+          <h2 id="faq-title">Questions</h2>
+          <details>
+            <summary>What do I need to use Dasher?</summary>
+            <p>An Apple TV with tvOS 27 or later, and an iPhone or iPad with iOS or iPadOS 27 or later, both signed in to the same iCloud account. You lay out the tiles on the iPhone or iPad, and the Apple TV shows them.</p>
+          </details>
+          <details>
+            <summary>Can I see my HomeKit doorbell or camera on Apple TV?</summary>
+            <p>Yes. The camera tile shows a live view of a HomeKit camera you choose, such as the front door. Video goes from your home to your Apple TV through HomeKit and is never recorded or stored.</p>
+          </details>
+          <details>
+            <summary>Can I show an RSS feed or news ticker on Apple TV?</summary>
+            <p>Yes. A feed tile shows the latest posts from any RSS or Atom feed, and the news ticker along the bottom scrolls today's posts from up to five feeds.</p>
+          </details>
+          <details>
+            <summary>What does the GitHub tile need?</summary>
+            <p>A GitHub user or organisation, and a fine-grained token for it with read-only access. Dasher on your iPhone checks the token with GitHub, then saves it encrypted in your private iCloud, where your Apple TV reads it.</p>
+          </details>
+          <details>
+            <summary>Does Dasher cost anything?</summary>
+            <p>No. It's free, with no ads and no accounts. There's an optional tip jar if you'd like to say thanks; it unlocks nothing.</p>
+          </details>
+          <details>
+            <summary>Does Dasher send my data anywhere?</summary>
+            <p>Dasher has no servers of its own. Your layout syncs through your own iCloud, feeds are fetched from the sites that publish them, weather comes from Apple Weather, and GitHub tokens are only sent to GitHub. The <a href="https://thechels.uk/app/privacy">privacy policy</a> has the details.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="get" id="get" aria-labelledby="get-title">
+        <div class="inner">
+          <img src="images/dasher-app-icon.svg" alt="" width="96" height="96">
+          <h2 id="get-title">Coming soon to the App Store</h2>
+          <p>Free, for Apple TV, iPhone and iPad.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="inner">
+        <p class="wordmark">Dasher</p>
+        <nav aria-label="More">
+          <a href="https://thechels.uk/app/privacy">Privacy</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+          <a href="https://thechels.uk/projects">Other apps</a>
+          <a href="https://github.com/thechelsuk/uk.thechels.dasher/issues/new/choose">Feedback</a>
+        </nav>
+        <p class="made">&copy; 2026 Made in the UK by <a href="https://thechels.uk/">thechelsuk</a></p>
+      </div>
+    </footer>
+
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></symbol>
+      <symbol id="i-weather" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M9 2v1.4M3.6 3.6l1 1M2 8h1.4M14.4 3.6l-1 1"/><path d="M8 20h9a4 4 0 0 0 .3-8 5 5 0 0 0-9.6 1.4A3.3 3.3 0 0 0 8 20z"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 19h10a4.5 4.5 0 0 0 .4-9 5.5 5.5 0 0 0-10.6 1.6A3.8 3.8 0 0 0 7 19z"/></symbol>
+      <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15h10a4.5 4.5 0 0 0 .4-9A5.5 5.5 0 0 0 6.8 7.6 3.8 3.8 0 0 0 7 15z"/><path d="M8 18l-1 3M12 18l-1 3M16 18l-1 3"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+      <symbol id="i-feed" viewBox="0 0 24 24"><circle cx="5.5" cy="18.5" r="1.8"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="M11 6l-8 6 8 6zM21 6l-8 6 8 6z" class="solid"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="M13 6l8 6-8 6zM3 6l8 6-8 6z" class="solid"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z" class="solid"/></symbol>
+    </svg>
+
+    <script src="dasher.js" defer></script>
+  </body>
+
+</html>

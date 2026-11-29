@@ -20,7 +20,7 @@ Free, with no ads, no accounts, no tracking and no servers of its own.
 ## Features
 
 | | |
-|---|---|
+| --- | --- |
 | **Camera** | A live view of a HomeKit camera. Never recorded, never stored. |
 | **Weather** | Now, today and the days ahead, from Apple Weather. |
 | **Feeds** | The latest posts from any RSS or Atom feed. |

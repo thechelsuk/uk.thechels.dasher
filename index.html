@@ -18,14 +18,14 @@
     <meta property="og:url" content="https://dasher.thechels.uk/">
     <meta property="og:title" content="Dasher: a dashboard for Apple TV">
     <meta property="og:description"
-      content="Cameras, weather, calendar, feeds, GitHub and Music on one calm Apple TV dashboard, laid out from your iPhone. Free, no ads, no accounts.">
+      content="Cameras, weather, calendar, feeds, GitHub and Music on one calm Apple TV dashboard, laid out from your iPhone. Free to download, no ads, no accounts.">
     <meta property="og:image" content="https://dasher.thechels.uk/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Dasher: your home, at a glance, on the big screen">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Dasher: a dashboard for Apple TV">
-    <meta name="twitter:description" content="Your home at a glance on the big screen. Free, no ads, no accounts.">
+    <meta name="twitter:description" content="Your home at a glance on the big screen. Free to download, no ads, no accounts.">
     <meta name="twitter:image" content="https://dasher.thechels.uk/images/og-image.png">
     <meta name="twitter:image:alt" content="Dasher: your home, at a glance, on the big screen">
     <title>Dasher: Apple TV Dashboard for Your Home</title>
@@ -75,20 +75,21 @@
               "@type": "Offer",
               "price": "0",
               "priceCurrency": "GBP",
-              "description": "Free, with no ads and no accounts. Optional tips unlock nothing."
+              "description": "Free, with no ads and no accounts. Optional tips."
             },
             "description": "Dasher is a dashboard for Apple TV: a 4 by 3 grid of tiles showing a HomeKit camera, Apple Weather, calendar events, RSS and Atom feeds, GitHub alerts and Apple Music, laid out from an iPhone or iPad and synced through the user's own iCloud.",
             "inLanguage": "en-GB",
             "featureList": [
               "HomeKit camera live view",
-              "Apple Weather: now, today and the days ahead",
+              "Apple Weather: now, the hours and days ahead, the chance of rain, sunrise and sunset",
               "RSS and Atom feeds, such as local alerts",
               "Today's and tomorrow's calendar events, shared from the iPhone",
               "GitHub Dependabot, code scanning and secret scanning alerts, issues and pull requests",
-              "Apple Music now playing, with play, pause, skip and shuffle",
+              "Music app controls: play, pause, skip and shuffle a playlist",
               "Smart stacks that rotate and bring anything new to the front",
               "A news ticker with today's posts from up to five feeds",
-              "Four themes: Ink and orange, Graphite and sage, Plum and peach, and Christmas",
+              "Four themes (Ink and orange, Graphite and sage, Plum and peach, Christmas) and a custom theme",
+              "Fireplace and aquarium tiles",
               "Laid out on iPhone or iPad, synced through iCloud"
             ],
             "author": { "@id": "https://thechels.uk/#person" },
@@ -116,7 +117,7 @@
               {
                 "@type": "Question",
                 "name": "Does Dasher cost anything?",
-                "acceptedAnswer": { "@type": "Answer", "text": "No. It's free, with no ads and no accounts. There's an optional tip jar if you'd like to say thanks; it unlocks nothing." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Dasher is free, with no ads and no accounts, and every tile and theme is included. There's a tip jar if you'd like to say thanks; tips unlock nothing." }
               },
               {
                 "@type": "Question",
@@ -157,7 +158,7 @@
         <div class="hero-copy">
           <p class="eyebrow">A dashboard for Apple TV</p>
           <h1 id="hero-title">Your home, at a glance, <em>on the big screen</em></h1>
-          <p class="lede">Who's at the door, whether it'll rain, what's on today, the local alerts, your GitHub and what's playing, on one calm screen. Laid out from your iPhone, free, with no ads and no accounts.</p>
+          <p class="lede">Who's at the door, whether it'll rain, what's on today, the local alerts, your GitHub and your music, on one calm screen. Laid out from your iPhone. Free to download, with no ads and no accounts.</p>
         </div>
 
         <div class="scene on" data-tv="ink">
@@ -275,7 +276,7 @@
             </g>
           </svg>
 
-          <div class="screen" role="img" aria-label="An Apple TV showing the Dasher dashboard: a front door camera, Cheltenham's weather, local alerts, GitHub, music playing, today's calendar and a rotating stack of bus, flood and power cut feeds, with a news ticker along the bottom.">
+          <div class="screen" role="img" aria-label="An Apple TV showing the Dasher dashboard: a front door camera, the weather, local alerts, GitHub, music controls, today's calendar and a rotating stack of bus, flood and power cut feeds, with a news ticker along the bottom.">
             <canvas class="static" width="160" height="90" aria-hidden="true"></canvas>
             <div class="dash" aria-hidden="true">
               <div class="garland">
@@ -296,7 +297,7 @@
               </div>
 
               <div class="tile weather">
-                <p class="th"><svg><use href="#i-weather"/></svg>Cheltenham</p>
+                <p class="th"><svg><use href="#i-weather"/></svg>Westbrook</p>
                 <div class="now">
                   <svg class="big"><use href="#i-rain"/></svg>
                   <p class="temp">11°</p>
@@ -314,12 +315,12 @@
               <div class="tile alerts">
                 <p class="th"><svg><use href="#i-feed"/></svg>Alerts</p>
                 <ul class="items">
-                  <li class="new"><span>Flood</span>Flood alert: Upper Bristol Avon area<time>12m</time></li>
+                  <li class="new"><span>Flood</span>Flood alert: Mill Brook<time>12m</time></li>
                   <li class="new"><span>Weather</span>Yellow warning: rain until 18:00<time>47m</time></li>
-                  <li><span>Power</span>Power cut: GL52, restored<time>1h</time></li>
-                  <li><span>Bus</span>Bus diversion: Hewlett Road<time>3h</time></li>
-                  <li><span>Roads</span>Road works: Bath Road lane closed<time>5h</time></li>
-                  <li><span>Rail</span>Rail: Cheltenham Spa minor delays<time>7h</time></li>
+                  <li><span>Power</span>Power cut: Park Avenue, restored<time>1h</time></li>
+                  <li><span>Bus</span>Bus diversion: Mill Lane<time>3h</time></li>
+                  <li><span>Roads</span>Road works: High Street lane closed<time>5h</time></li>
+                  <li><span>Rail</span>Rail: Westbrook minor delays<time>7h</time></li>
                 </ul>
               </div>
 
@@ -327,7 +328,7 @@
                 <p class="th"><svg><use href="#i-music"/></svg>Music</p>
                 <div class="np">
                   <span class="art"></span>
-                  <p><b>Morning Light</b><span>The Demo Band</span></p>
+                  <p><b>Playing in the Music app</b></p>
                 </div>
                 <span class="bar"><i></i></span>
                 <p class="controls"><svg><use href="#i-prev"/></svg><svg><use href="#i-pause"/></svg><svg><use href="#i-next"/></svg></p>
@@ -336,10 +337,10 @@
               <div class="tile github">
                 <p class="th"><svg><use href="#i-github"/></svg>GitHub</p>
                 <ul class="repos">
-                  <li><b>com.uk.hiyd</b><span class="alert">1 Dependabot</span><span>2 issues</span></li>
-                  <li><b>uk.cheltenham-od</b><span>6 issues</span><span>2 PRs</span></li>
-                  <li><b>hq</b><span>3 issues</span><span>1 PR</span></li>
-                  <li><b>news</b><span>3 issues</span></li>
+                  <li><b>recipe-app</b><span class="alert">1 Dependabot</span><span>2 issues</span></li>
+                  <li><b>garden-planner</b><span>6 issues</span><span>2 PRs</span></li>
+                  <li><b>website</b><span>3 issues</span><span>1 PR</span></li>
+                  <li><b>notes</b><span>3 issues</span></li>
                 </ul>
               </div>
 
@@ -364,30 +365,30 @@
                 <div class="card is-on">
                   <p class="th"><svg><use href="#i-feed"/></svg>Bus disruptions</p>
                   <ul class="items">
-                    <li class="new"><span>Bus</span>Stagecoach D: diverted via Hales Road<time>12m</time></li>
-                    <li><span>Bus</span>Route 94: Gloucester Road stop closed<time>47m</time></li>
+                    <li class="new"><span>Bus</span>Route D: diverted via Mill Lane<time>12m</time></li>
+                    <li><span>Bus</span>Route 7: Station Road stop closed<time>47m</time></li>
                   </ul>
                 </div>
                 <div class="card">
                   <p class="th"><svg><use href="#i-feed"/></svg>Flood</p>
                   <ul class="items">
-                    <li class="new"><span>Flood</span>Flood alert: River Chelt<time>12m</time></li>
-                    <li><span>Flood</span>Flood alert: Upper Bristol Avon area<time>47m</time></li>
+                    <li class="new"><span>Flood</span>Flood alert: Mill Brook<time>12m</time></li>
+                    <li><span>Flood</span>River levels falling at West Bridge<time>47m</time></li>
                   </ul>
                 </div>
                 <div class="card">
                   <p class="th"><svg><use href="#i-feed"/></svg>Power cuts</p>
                   <ul class="items">
-                    <li><span>Power</span>Power cut: GL52, restored<time>12m</time></li>
-                    <li><span>Power</span>Planned work: GL50, Tuesday 09:00<time>47m</time></li>
+                    <li><span>Power</span>Power cut: Park Avenue, restored<time>12m</time></li>
+                    <li><span>Power</span>Planned work: Church Street, 09:00<time>47m</time></li>
                   </ul>
                 </div>
                 <p class="dots"><i></i><i></i><i></i></p>
               </div>
 
               <div class="ticker">
-                <p><span><b>Local:</b> Promenade lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Tewkesbury Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
-                <p aria-hidden="true"><span><b>Local:</b> Promenade lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Tewkesbury Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
+                <p><span><b>Local:</b> Christmas lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Station Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
+                <p aria-hidden="true"><span><b>Local:</b> Christmas lights switched on</span><span><b>Tech:</b> A new beta of tvOS is out</span><span><b>Blog:</b> Building a dashboard for the living room</span><span><b>Local:</b> New cycle lane opens on Station Road</span><span><b>Tech:</b> Five tips for a tidier home screen</span></p>
               </div>
             </div>
             <span class="glass" aria-hidden="true"></span>
@@ -401,11 +402,12 @@
           <button type="button" data-tv-theme="plum" aria-pressed="false"><i style="--a:#2A1131;--b:#F6A06B"></i>Plum and peach</button>
           <button type="button" data-tv-theme="christmas" aria-pressed="false"><i style="--a:#052E1A;--b:#FF8E85"></i>Christmas</button>
         </div>
+        <p class="picker-note">Or make your own, with a name and colours you choose.</p>
       </section>
 
       <section class="tiles" id="tiles" aria-labelledby="tiles-title">
         <div class="inner">
-          <h2 id="tiles-title">Six kinds of tile</h2>
+          <h2 id="tiles-title">Eight kinds of tile</h2>
           <p class="section-lede">Put them anywhere on a 4 by 3 grid, as big or as small as you like.</p>
           <ul class="tile-list">
             <li>
@@ -416,7 +418,7 @@
             <li>
               <svg aria-hidden="true"><use href="#i-weather"/></svg>
               <h3>Weather</h3>
-              <p>Now, today's high and low, and the days ahead, from Apple Weather, for any town or postcode.</p>
+              <p>Now, the hours and days ahead, the chance of rain and the next sunrise or sunset, from Apple Weather, for any town or postcode.</p>
             </li>
             <li>
               <svg aria-hidden="true"><use href="#i-feed"/></svg>
@@ -436,7 +438,17 @@
             <li>
               <svg aria-hidden="true"><use href="#i-music"/></svg>
               <h3>Music</h3>
-              <p>What's playing on the Apple TV, with play, pause and skip, or a button that shuffles a playlist.</p>
+              <p>Play, pause and skip the Music app on the Apple TV, or shuffle your library or a playlist.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-fire"/></svg>
+              <h3>Fireplace</h3>
+              <p>A log fire across a 2 by 2 space, for cold nights.</p>
+            </li>
+            <li>
+              <svg aria-hidden="true"><use href="#i-fish"/></svg>
+              <h3>Aquarium</h3>
+              <p>Fish, seaweed and bubbles across a 2 by 2 space.</p>
             </li>
           </ul>
         </div>
@@ -497,7 +509,7 @@
           </details>
           <details>
             <summary>Does Dasher cost anything?</summary>
-            <p>No. It's free, with no ads and no accounts. There's an optional tip jar if you'd like to say thanks; it unlocks nothing.</p>
+            <p>Dasher is free, with no ads and no accounts, and every tile and theme is included. There's a tip jar if you'd like to say thanks; tips unlock nothing.</p>
           </details>
           <details>
             <summary>Does Dasher send my data anywhere?</summary>
@@ -511,6 +523,7 @@
           <img src="images/dasher-app-icon.svg" alt="" width="96" height="96">
           <h2 id="get-title">Coming soon to the App Store</h2>
           <p>Free, for Apple TV, iPhone and iPad.</p>
+          <p class="get-small">Every tile and theme is included. There's a tip jar if you'd like to say thanks.</p>
         </div>
       </section>
     </main>
@@ -537,6 +550,8 @@
       <symbol id="i-feed" viewBox="0 0 24 24"><circle cx="5.5" cy="18.5" r="1.8"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></symbol>
       <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
       <symbol id="i-github" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+      <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21c-4 0-6.5-2.6-6.5-6 0-3.6 3-5.6 3.6-9 2.4 1.6 3.4 3.6 3.4 5.4 1-.8 1.6-2 1.7-3.4 2.2 1.8 3.8 4.4 3.8 7 0 3.4-2.5 6-6 6z"/><path d="M4 21h16"/></symbol>
+      <symbol id="i-fish" viewBox="0 0 24 24"><path d="M3 12c3-5 9-6 13-1l5-4v10l-5-4c-4 5-10 4-13-1z"/><path d="M8 11h.01"/></symbol>
       <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></symbol>
       <symbol id="i-prev" viewBox="0 0 24 24"><path d="M11 6l-8 6 8 6zM21 6l-8 6 8 6z" class="solid"/></symbol>
       <symbol id="i-next" viewBox="0 0 24 24"><path d="M13 6l8 6-8 6zM3 6l8 6-8 6z" class="solid"/></symbol>

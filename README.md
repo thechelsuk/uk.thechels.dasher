@@ -22,18 +22,20 @@ Free, with no ads, no accounts, no tracking and no servers of its own.
 | | |
 | --- | --- |
 | **Camera** | A live view of a HomeKit camera. Never recorded, never stored. |
-| **Weather** | Now, today and the days ahead, from Apple Weather. |
+| **Weather** | Now, the hours and days ahead, rain, sunrise and sunset, from Apple Weather. |
 | **Feeds** | The latest posts from any RSS or Atom feed. |
 | **Calendar** | Today's and tomorrow's events, shared from your iPhone. |
 | **GitHub** | Dependabot, code scanning and secret scanning alerts, issues and pull requests. |
-| **Music** | What's playing, with play, pause, skip and shuffle. |
+| **Music** | Play, pause and skip the Music app, or shuffle a playlist. |
 | **Smart stacks** | Several tiles in one place take turns, and anything new comes to the front. |
 | **News ticker** | Today's posts from up to five feeds along the bottom. |
-| **Themes** | Ink and orange, Graphite and sage, Plum and peach, and Christmas. |
+| **Themes** | Ink and orange, Graphite and sage, Plum and peach, Christmas, or your own. |
+| **Fireplace** | A log fire tile. |
+| **Aquarium** | Fish, seaweed and bubbles. |
 
 ## Pricing and requirements
 
-- **Free**
+- **Free**, with every tile and theme included, and a tip jar
 - Apple TV with tvOS 27 or later
 - iPhone or iPad with iOS or iPadOS 27 or later, signed in to the same iCloud account
 
